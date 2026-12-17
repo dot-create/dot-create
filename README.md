@@ -21,7 +21,8 @@ I build full-stack applications, reliable backend systems and practical business
 
 | Project | Contribution |
 | --- | --- |
-| **BookHere** | React Native and Expo booking app, payments and WordPress REST APIs. [Documentation](https://github.com/webpenter/bookhere-documentation). |
+| **BookHere** | React Native and Expo booking app, payments and WordPress REST APIs. |
+| **BookHere Documentation Hub** | React 19 and Vite documentation portal with searchable setup guides, interactive navigation and a Gemini-powered AI assistant. [Project](https://github.com/webpenter/bookhere-documentation). |
 | **Houzilo / Houzez** | WordPress and API integrations for real-estate mobile apps. [Documentation](https://github.com/webpenter/houzilo-mobile-documentation). |
 | **Homey & Listeo** | Custom WordPress plugins, listing, rental and booking workflows. |
 | **Ranch Master** | React and Node.js livestock management platform covering animal records, finance, inventory and ranch operations. [Project](https://github.com/codesired/ranch-master). |
