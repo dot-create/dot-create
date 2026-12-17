@@ -11,7 +11,7 @@ I develop web and mobile applications, design reliable backend systems, and turn
 A self-hosted conversational commerce platform for independent restaurants, designed and built as a solo full-stack project. It connects direct WhatsApp and mobile web ordering to kitchen operations, location-based delivery pricing and customer support.
 
 **Stack:** Node.js · Express · SQLite · JavaScript · WhatsApp Cloud API  
-**Status:** Feature-complete MVP — final production validation pending.
+**Status:** Feature-complete single-shop MVP — final production validation pending.
 
 | Product capabilities | Engineering highlights |
 | --- | --- |
@@ -22,7 +22,9 @@ A self-hosted conversational commerce platform for independent restaurants, desi
 
 **Quality assurance:** 361 passing automated assertions across 50+ scenarios, as reported in the project documentation.
 
-[**Explore the product, architecture, business economics and engineering case study →**](./portfolio/slice-and-fire.md)
+[**Explore the full product case study, architecture and engineering decisions →**](./portfolio/slice-and-fire.md)
+
+[View the complete order flow and conversation examples](./portfolio/slice-and-fire.md#complete-order-flow)
 
 *Proprietary implementation code and customer data remain private.*
 
@@ -45,7 +47,7 @@ A self-hosted conversational commerce platform for independent restaurants, desi
 
 | Project | Contribution |
 | --- | --- |
-| **[Slice & Fire](./portfolio/slice-and-fire.md)** | Solo full-stack project integrating WhatsApp and web ordering, kitchen operations, delivery pricing and human handoff; feature-complete MVP pending production validation. |
+| **[Slice & Fire](./portfolio/slice-and-fire.md)** | Solo full-stack project integrating WhatsApp and web ordering, kitchen operations, delivery pricing and human handoff; feature-complete single-shop MVP pending production validation. |
 | **AB Solid** | Laravel backend and REST APIs for a multi-tenant construction inspection SaaS, plus Angular frontend features. |
 | **BookHere Mobile** | React Native and Expo booking application with payment integrations. |
 | **BookHere Backend** | WordPress REST APIs connecting the mobile application to the Homey booking platform. |
