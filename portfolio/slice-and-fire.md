@@ -11,6 +11,14 @@
 | Status | Feature-complete single-shop MVP; final production validation pending |
 | Quality assurance | 361 passing automated assertions across 50+ scenarios, as reported in project documentation |
 
+## Product demo
+
+Watch the original product walkthrough, presented in a compressed playback copy for GitHub's inline video player. The full-resolution original is preserved separately.
+
+https://github.com/user-attachments/assets/d729dfcd-dcbf-4059-9dfd-afbebe83879b
+
+[Download the original MP4 (1080 × 1920, 56 seconds)](https://github.com/dot-create/dot-create/raw/refs/heads/main/slice-and-fire-demo.mp4)
+
 ## Business problem and solution
 
 Independent restaurants often rely on phone orders or third-party delivery marketplaces. Manual order-taking creates friction during busy periods, while marketplace commissions can reduce order margins. Slice & Fire gives restaurants a direct-to-customer channel using an interface customers already know: WhatsApp.
@@ -259,6 +267,6 @@ These are product design benefits; realized improvements depend on live deployme
 
 ## Scope and confidentiality
 
-This portfolio entry combines the product demonstration and author-provided technical description. It does not claim independently verified production traffic, revenue, performance or realized savings. Proprietary source code, credentials and customer information remain private. The original promotional video is not currently embedded in this repository; the workflow examples above provide a text-based product walkthrough.
+This portfolio entry combines the product demonstration and author-provided technical description. It does not claim independently verified production traffic, revenue, performance or realized savings. Proprietary source code, credentials and customer information remain private. The product demonstration is available above, alongside sanitized text-based workflow examples.
 
 [Back to portfolio](../README.md)
