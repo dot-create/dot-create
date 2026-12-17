@@ -1,41 +1,42 @@
-# Ahmad Raza
+![Ahmad Raza — Full-Stack Software Developer. Web, mobile, SaaS and automation.](assets/portfolio-header.svg)
 
-**Full Stack Software Developer — Web, Mobile & SaaS**
-
-I build full-stack applications, reliable backend systems and practical business automation. My focus is on API engineering, multi-tenant SaaS, cross-platform mobile development and maintainable software.
+I build full-stack applications, reliable backend systems and practical business automation, with a focus on API engineering, multi-tenant SaaS and cross-platform mobile development.
 
 [LinkedIn](https://www.linkedin.com/in/ahmad-raza-021848201) · [GitHub repositories](https://github.com/dot-create?tab=repositories) · Pakistan
 
-## Core technologies
+## Featured projects
 
-| Area | Stack |
-| --- | --- |
-| Backend | PHP, Laravel, Node.js, Express, REST APIs |
-| Frontend | JavaScript, TypeScript, React, Angular, Tailwind CSS |
-| Mobile | React Native, Expo, app-store releases |
-| Data | MySQL, SQLite, Eloquent |
-| Architecture & integration | Multi-tenant SaaS, RBAC, authentication, webhooks, payment integrations |
-| Tooling | Git, GitHub, automated testing, AI-assisted development |
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/dot-create/Fire-Slice"><img src="assets/project-slice-fire.svg" alt="Slice &amp; Fire — WhatsApp ordering and kitchen automation" width="100%"></a><br><strong>Slice &amp; Fire</strong> · <a href="https://github.com/dot-create/Fire-Slice#product-demo">Watch demo</a></td>
+<td width="50%" valign="top"><a href="https://github.com/dot-create/Electricity-Monitor"><img src="assets/project-electricity.svg" alt="Electricity Monitor — mobile meter readings and consumption analytics" width="100%"></a><br><strong><a href="https://github.com/dot-create/Electricity-Monitor">Electricity Monitor</a></strong></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/dot-create/ocr"><img src="assets/project-ocr.svg" alt="OCR Document Parser — certificate extraction and structured exports" width="100%"></a><br><strong><a href="https://github.com/dot-create/ocr">OCR Document Parser</a></strong></td>
+<td width="50%" valign="top"><a href="https://github.com/dot-create/asbestos-city-pages"><img src="assets/project-city-pages.svg" alt="City Pages Generator — CSV-driven WordPress page creation" width="100%"></a><br><strong><a href="https://github.com/dot-create/asbestos-city-pages">City Pages Generator</a></strong></td>
+</tr>
+</table>
 
-## Selected work
+## Selected professional work
 
 | Project | Contribution |
 | --- | --- |
-| **[Slice & Fire](https://github.com/dot-create/Fire-Slice)** | Solo full-stack restaurant ordering and automation platform. [Case study and demo](https://github.com/dot-create/Fire-Slice#product-demo). |
-| **AB Solid** | Laravel APIs and Angular features for a multi-tenant construction inspection SaaS. |
-| **BookHere** | React Native and Expo booking app, payment integrations and WordPress REST APIs. |
-| **Houzilo / Houzez** | WordPress and API integrations for real-estate mobile applications. |
+| **AB Solid** | Laravel APIs and Angular features for multi-tenant construction inspection SaaS. |
+| **BookHere** | React Native and Expo booking app, payments and WordPress REST APIs. [Documentation](https://github.com/webpenter/bookhere-documentation). |
+| **Houzilo / Houzez** | WordPress and API integrations for real-estate mobile apps. [Documentation](https://github.com/webpenter/houzilo-mobile-documentation). |
 | **Homey & Listeo** | Custom WordPress plugins, listing, rental and booking workflows. |
 
-## Public repositories
+[Related public project: Ranch Master](https://github.com/codesired/ranch-master) — livestock operations platform.
 
-- [Electricity Monitor](https://github.com/dot-create/Electricity-Monitor) — Mobile meter readings and consumption analytics.
-- [OCR Document Parser](https://github.com/dot-create/ocr) — Python document extraction and structured exports.
-- [City Pages Generator](https://github.com/dot-create/asbestos-city-pages) — WordPress plugin for CSV-driven page generation.
-- [Ranch Master](https://github.com/codesired/ranch-master) — Related public livestock operations platform.
-- [BookHere documentation](https://github.com/webpenter/bookhere-documentation) · [Houzilo documentation](https://github.com/webpenter/houzilo-mobile-documentation) — Related public project resources.
+## Core technologies
 
-Client-owned code and confidential information remain private.
+| Backend & data | Frontend & mobile | Architecture & tooling |
+| --- | --- | --- |
+| PHP · Laravel · Node.js · Express | JavaScript · TypeScript · React · Angular | REST APIs · Webhooks · RBAC |
+| MySQL · SQLite · Eloquent | React Native · Expo · Tailwind CSS | Multi-tenant SaaS · Authentication · Payments |
+| Python (learning) | App-store releases | Git · GitHub · Automated testing · AI-assisted development |
 
 **Education:** MSc Computer Science, 2022.  
 **Current focus:** Software architecture, Python, automated testing and AI-powered automation.
+
+Client-owned code and confidential information remain private.
