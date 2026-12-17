@@ -6,23 +6,23 @@
 
 I develop web and mobile applications, design reliable backend systems, and turn business requirements into maintainable software. My work spans multi-tenant SaaS, booking platforms, business automation, secure integrations and cross-platform mobile development.
 
-## Featured project: Slice & Fire — WhatsApp-first restaurant ordering platform
+## Featured project: Slice & Fire — WhatsApp-First Restaurant Ordering & Automation Platform
 
-A full-stack conversational commerce platform enabling independent food businesses to accept direct orders, manage kitchen workflows and communicate with customers without third-party aggregator commissions.
+A self-hosted conversational commerce platform for independent restaurants, designed and built as a solo full-stack project. It connects direct WhatsApp and mobile web ordering to kitchen operations, location-based delivery pricing and customer support.
 
 **Stack:** Node.js · Express · SQLite · JavaScript · WhatsApp Cloud API  
-**Status:** MVP — production validation pending.
+**Status:** Feature-complete MVP — final production validation pending.
 
 | Product capabilities | Engineering highlights |
 | --- | --- |
-| Guided and free-text WhatsApp ordering | Deterministic state machine and intent parser |
-| Mobile web ordering and repeat orders | Atomic single-use tokens and server-side validation |
+| Guided and free-text WhatsApp ordering | Deterministic 10-state conversation engine |
+| Mobile web ordering and repeat orders | Single-use tokens and server-side validation |
 | Location-based delivery pricing | Haversine distance calculations |
 | Kitchen dashboard and human support | Per-customer concurrency control and resilient API integration |
 
-**Quality assurance:** 361 passing automated assertions reported in project documentation.
+**Quality assurance:** 361 passing automated assertions across 50+ scenarios, as reported in the project documentation.
 
-[**Explore the product, architecture and engineering case study →**](./portfolio/slice-and-fire.md)
+[**Explore the product, architecture, business economics and engineering case study →**](./portfolio/slice-and-fire.md)
 
 *Proprietary implementation code and customer data remain private.*
 
@@ -45,7 +45,7 @@ A full-stack conversational commerce platform enabling independent food business
 
 | Project | Contribution |
 | --- | --- |
-| **[Slice & Fire](./portfolio/slice-and-fire.md)** | Full-stack conversational commerce platform with WhatsApp and web ordering, kitchen operations, delivery pricing and human handoff; MVP pending production validation. |
+| **[Slice & Fire](./portfolio/slice-and-fire.md)** | Solo full-stack project integrating WhatsApp and web ordering, kitchen operations, delivery pricing and human handoff; feature-complete MVP pending production validation. |
 | **AB Solid** | Laravel backend and REST APIs for a multi-tenant construction inspection SaaS, plus Angular frontend features. |
 | **BookHere Mobile** | React Native and Expo booking application with payment integrations. |
 | **BookHere Backend** | WordPress REST APIs connecting the mobile application to the Homey booking platform. |
