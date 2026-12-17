@@ -22,6 +22,14 @@ A self-hosted conversational commerce platform for independent restaurants, desi
 
 **Quality assurance:** 361 passing automated assertions across 50+ scenarios, as reported in the project documentation.
 
+### Product demo
+
+56-second walkthrough of the WhatsApp ordering experience and kitchen dashboard.
+
+https://github.com/user-attachments/assets/d729dfcd-dcbf-4059-9dfd-afbebe83879b
+
+[Download the original full-resolution MP4 (1080 × 1920)](https://github.com/dot-create/dot-create/raw/refs/heads/main/slice-and-fire-demo.mp4)
+
 [**Explore the full product case study, architecture and engineering decisions →**](./portfolio/slice-and-fire.md)
 
 [View the complete order flow and conversation examples](./portfolio/slice-and-fire.md#complete-order-flow)
