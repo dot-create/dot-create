@@ -13,7 +13,7 @@ I build full-stack applications, reliable backend systems and practical business
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/dot-create/ocr"><img src="assets/project-ocr.svg" alt="OCR Document Parser — certificate extraction and structured exports" width="100%"></a><br><strong><a href="https://github.com/dot-create/ocr">OCR Document Parser</a></strong></td>
-<td width="50%" valign="top"><a href="https://github.com/dot-create/asbestos-city-pages"><img src="assets/project-city-pages.svg" alt="City Pages Generator — CSV-driven WordPress page creation" width="100%"></a><br><strong><a href="https://github.com/dot-create/asbestos-city-pages">City Pages Generator</a></strong></td>
+<td width="50%" valign="top"><a href="https://github.com/dot-create/dot-create/blob/main/portfolio/ab-solid.md"><img src="assets/project-ab-solid.svg" alt="AB Solid — construction inspections and project management SaaS" width="100%"></a><br><strong><a href="https://github.com/dot-create/dot-create/blob/main/portfolio/ab-solid.md">AB Solid</a></strong> · <a href="https://app-solid.be">Live platform</a></td>
 </tr>
 </table>
 
@@ -21,7 +21,6 @@ I build full-stack applications, reliable backend systems and practical business
 
 | Project | Contribution |
 | --- | --- |
-| **AB Solid** | Laravel APIs and Angular features for multi-tenant construction inspection SaaS. |
 | **BookHere** | React Native and Expo booking app, payments and WordPress REST APIs. [Documentation](https://github.com/webpenter/bookhere-documentation). |
 | **Houzilo / Houzez** | WordPress and API integrations for real-estate mobile apps. [Documentation](https://github.com/webpenter/houzilo-mobile-documentation). |
 | **Homey & Listeo** | Custom WordPress plugins, listing, rental and booking workflows. |
