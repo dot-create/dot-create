@@ -15,10 +15,6 @@ I build full-stack applications, reliable backend systems and practical business
 <td width="50%" valign="top"><a href="https://github.com/dot-create/ocr"><img src="assets/project-ocr.svg" alt="OCR Document Parser — certificate extraction and structured exports" width="100%"></a><br><strong><a href="https://github.com/dot-create/ocr">OCR Document Parser</a></strong></td>
 <td width="50%" valign="top"><a href="https://github.com/dot-create/AB-Solid"><img src="assets/project-ab-solid.svg" alt="AB Solid — construction inspections and project management SaaS" width="100%"></a><br><strong><a href="https://github.com/dot-create/AB-Solid">AB Solid</a></strong> · <a href="https://app-solid.be">Live platform</a></td>
 </tr>
-<tr>
-<td width="50%" valign="top"><a href="https://github.com/codesired/ranch-master"><img src="assets/project-ranch-master.svg" alt="Ranch Master — livestock, finance and ranch operations management" width="100%"></a><br><strong><a href="https://github.com/codesired/ranch-master">Ranch Master</a></strong></td>
-<td width="50%" valign="top"></td>
-</tr>
 </table>
 
 ## Selected professional work
@@ -28,6 +24,7 @@ I build full-stack applications, reliable backend systems and practical business
 | **BookHere** | React Native and Expo booking app, payments and WordPress REST APIs. [Documentation](https://github.com/webpenter/bookhere-documentation). |
 | **Houzilo / Houzez** | WordPress and API integrations for real-estate mobile apps. [Documentation](https://github.com/webpenter/houzilo-mobile-documentation). |
 | **Homey & Listeo** | Custom WordPress plugins, listing, rental and booking workflows. |
+| **Ranch Master** | React and Node.js livestock management platform covering animal records, finance, inventory and ranch operations. [Project](https://github.com/codesired/ranch-master). |
 
 ## Core technologies
 
