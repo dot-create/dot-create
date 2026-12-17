@@ -6,6 +6,23 @@
 
 I develop web and mobile applications, design reliable backend systems, and turn business requirements into maintainable software. My work spans multi-tenant SaaS, booking platforms, business automation, secure integrations and cross-platform mobile development.
 
+## Featured project: Slice & Fire — WhatsApp restaurant ordering
+
+**A conversational ordering experience for restaurants, connected to an operational kitchen board.** The project is **in development**; the product demo below shows the intended ordering flow and kitchen updates, not verified production performance.
+
+| Customer experience | Restaurant operations |
+| --- | --- |
+| Orders directly in WhatsApp | Orders appear as cards on a kitchen board |
+| Interactive menu and add-more prompts | Status progression across order stages |
+| Delivery or collection choices | Staff-facing order visibility |
+| Address collection and order review | Notifications for important order events |
+
+**Demo flow:** Customer starts a WhatsApp conversation → selects items → reviews and confirms the order → shares delivery details → kitchen board reflects order progress.
+
+[**Read the complete project case study →**](./portfolio/slice-and-fire.md)
+
+*Client/project implementation code, API credentials and customer data are not published.*
+
 ## Technical stack
 
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white) ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
@@ -25,7 +42,7 @@ I develop web and mobile applications, design reliable backend systems, and turn
 
 | Project | Contribution |
 | --- | --- |
-| **Slice & Fire** | WhatsApp restaurant ordering platform with order capture, web ordering and staff workflows. Currently in development. |
+| **[Slice & Fire](./portfolio/slice-and-fire.md)** | WhatsApp restaurant ordering experience, interactive order capture and kitchen-board workflows; in development. |
 | **AB Solid** | Laravel backend and REST APIs for a multi-tenant construction inspection SaaS, plus Angular frontend features. |
 | **BookHere Mobile** | React Native and Expo booking application with payment integrations. |
 | **BookHere Backend** | WordPress REST APIs connecting the mobile application to the Homey booking platform. |
