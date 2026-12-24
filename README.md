@@ -8,18 +8,20 @@ I build business software that connects reliable backend systems with practical 
 
 <table>
   <tr>
-    <td width="28%" valign="middle"><a href="https://github.com/dot-create/Fire-Slice"><img src="assets/profile-slice-fire.svg" alt="WhatsApp chat connected to a kitchen dashboard" width="220"></a></td>
+    <td width="28%" valign="middle"><a href="https://github.com/dot-create/Fire-Slice"><img src="assets/profile-slice-fire-artwork.jpg" alt="WhatsApp chat connected to a kitchen dashboard" width="220"></a></td>
     <td valign="top"><strong><a href="https://github.com/dot-create/Fire-Slice">Slice &amp; Fire</a></strong><br>WhatsApp-first restaurant ordering and kitchen automation. Designed and built the ordering flow, mobile web cart, live kitchen dashboard and status notifications.<br><sub>Node.js · Express · SQLite · WhatsApp Cloud API</sub><br><a href="https://github.com/dot-create/Fire-Slice">Case study</a> · <a href="https://github.com/dot-create/Fire-Slice#product-demo">Video demo</a></td>
   </tr>
   <tr>
-    <td width="28%" valign="middle"><a href="https://github.com/dot-create/Construction-Inspection-SaaS"><img src="assets/profile-inspection.svg" alt="Inspection checklist and PDF report" width="220"></a></td>
+    <td width="28%" valign="middle"><a href="https://github.com/dot-create/Construction-Inspection-SaaS"><img src="assets/profile-inspection-artwork.jpg" alt="Inspection checklist and PDF report" width="220"></a></td>
     <td valign="top"><strong><a href="https://github.com/dot-create/Construction-Inspection-SaaS">Construction Inspection SaaS</a></strong><br>Inspection planning, field reporting, automated scoring and PDF generation. My contribution includes Laravel backend and API development alongside Angular application work.<br><sub>Laravel · Angular · TypeScript · REST APIs</sub><br><a href="https://github.com/dot-create/Construction-Inspection-SaaS">Case study &amp; architecture</a></td>
   </tr>
   <tr>
-    <td width="28%" valign="middle"><a href="https://github.com/dot-create/BookHere"><img src="assets/profile-bookhere.svg" alt="Mobile property booking application connected to a backend" width="220"></a></td>
+    <td width="28%" valign="middle"><a href="https://github.com/dot-create/BookHere"><img src="assets/profile-bookhere-artwork.jpg" alt="Mobile property booking application connected to a backend" width="220"></a></td>
     <td valign="top"><strong><a href="https://github.com/dot-create/BookHere">BookHere</a></strong><br>Cross-platform property rental and booking application. Developed mobile features, marketplace API integrations and payment-related workflows.<br><sub>React Native · Expo · TypeScript · PHP · WordPress</sub><br><a href="https://github.com/dot-create/BookHere">Mobile app</a> · <a href="https://github.com/dot-create/BookHere-Backend">Backend APIs</a></td>
   </tr>
 </table>
+
+<sub>Project artwork is illustrative; case studies contain the product details and workflows.</sub>
 
 ## Selected professional work
 
