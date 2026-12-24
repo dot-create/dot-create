@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="244" viewBox="0 0 1200 244" role="img" aria-labelledby="t d">
+<title id="t">Ahmad Raza — Full-Stack Software Developer</title><desc id="d">Backend engineering, web and mobile applications.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0e1a2d"/><stop offset="1" stop-color="#152e40"/></linearGradient><pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#94c9db" stroke-opacity=".08"/></pattern><linearGradient id="acc"><stop stop-color="#66e3c4"/><stop offset="1" stop-color="#9fc0fc"/></linearGradient></defs>
+<rect x="1" y="1" width="1198" height="242" rx="20" fill="url(#bg)" stroke="#355367"/>
+<path d="M785 1h394q20 0 20 20v202q0 20-20 20H785Z" fill="url(#grid)"/>
+<rect x="48" y="36" width="55" height="4" rx="2" fill="#66e3c4"/>
+<text x="48" y="96" font-family="Arial,Helvetica,sans-serif" font-size="55" font-weight="700" fill="#f3f7fb">Ahmad Raza</text>
+<text x="50" y="139" font-family="Arial,Helvetica,sans-serif" font-size="29" font-weight="600" fill="#a5c9f2">Full-Stack Software Developer</text>
+<text x="50" y="179" font-family="Arial,Helvetica,sans-serif" font-size="22" fill="#c6d6e3">Backend engineering · SaaS · Web &amp; mobile applications</text>
+<g transform="translate(825 32)">
+<rect x="0" y="0" width="303" height="180" rx="17" fill="#101f30" stroke="#426179" stroke-width="1.5"/>
+<path d="M0 37H303" stroke="#426179"/><circle cx="21" cy="19" r="4" fill="#66e3c4"/><circle cx="37" cy="19" r="4" fill="#8fb4d3"/><circle cx="53" cy="19" r="4" fill="#526b86"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M94 64L62 94l32 30m115-60 32 30-32 30m-43-60-30 60" stroke="url(#acc)" stroke-width="7"/><path d="M63 151h62m17 0h32m14 0h52" stroke="#57758d" stroke-width="5"/></g>
+</g></svg>
