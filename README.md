@@ -8,6 +8,12 @@ I'm a full-stack software developer who enjoys solving business problems through
 
 ## Selected projects
 
+<p align="center">
+  <a href="https://github.com/dot-create/Construction-Inspection-SaaS"><img src="assets/profile-inspection-artwork.jpg" alt="Construction inspection and reporting — illustrative preview" width="32%"></a>
+  <a href="https://github.com/dot-create/WhatsApp-Restaurant-Ordering"><img src="assets/profile-slice-fire-artwork.jpg" alt="WhatsApp ordering and kitchen operations — illustrative preview" width="32%"></a>
+  <a href="https://github.com/dot-create/BookHere"><img src="assets/profile-bookhere-artwork.jpg" alt="BookHere mobile property booking — illustrative preview" width="32%"></a>
+</p>
+
 | Project | Contribution & focus |
 | --- | --- |
 | **[Construction Inspection SaaS](https://github.com/dot-create/Construction-Inspection-SaaS)** | Laravel APIs and Angular features for inspection management, safety scoring and PDF reporting. |
