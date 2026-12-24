@@ -2,7 +2,9 @@
 
 ## About me
 
-I'm a full-stack software developer who enjoys solving business problems through reliable, practical software. I work on backend architecture, web and mobile applications, SaaS platforms, and workflow automation.
+I'm a Full-Stack Software Developer focused on building reliable, scalable, and business-driven software solutions. My experience spans backend engineering, REST API development, web and mobile applications, SaaS platforms, and workflow automation.
+
+I enjoy solving complex technical problems, simplifying business workflows, and turning real-world requirements into maintainable software. I also leverage AI-assisted development tools to improve productivity and engineering efficiency.
 
 [LinkedIn](https://www.linkedin.com/in/ahmad-raza-021848201) · [Repositories](https://github.com/dot-create?tab=repositories) · Pakistan
 
