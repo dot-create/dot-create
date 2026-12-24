@@ -37,33 +37,46 @@ I enjoy solving complex technical problems, simplifying business workflows, and 
   </tr>
 </table>
 
-### Additional professional work
+### Other professional projects
 
-- [BookHere Documentation](https://github.com/webpenter/bookhere-documentation) — interactive product documentation and AI assistant.
-- [Ranch Master](https://github.com/codesired/ranch-master) — livestock and ranch management.
-- [Houzilo / Houzez](https://github.com/webpenter/houzilo-mobile-documentation) — real-estate API integration.
-- **Homey & Listeo** — WordPress marketplace customizations.
+| Project | Scope & contribution |
+| --- | --- |
+| **[BookHere Documentation](https://github.com/webpenter/bookhere-documentation)** | Interactive product documentation and AI assistant. |
+| **[Ranch Master](https://github.com/codesired/ranch-master)** | Livestock and ranch management platform. |
+| **[Houzilo / Houzez](https://github.com/webpenter/houzilo-mobile-documentation)** | REST API development and integration for a real estate mobile application. |
+| **Homey & Listeo** | WordPress theme customization and marketplace functionality. |
 
 ## Professional experience
 
-**Full-Stack Developer** · Webpenter Inc. · 2023–Present
+**Full-Stack Developer** · Webpenter Inc. · 2023–Present  
+Full-stack SaaS development, web and mobile applications, REST APIs, payment integrations, WordPress customization and business workflow automation.
 
-**PHP / Laravel Backend Developer** · Vital Analytics · 2022–2023
+**PHP / Laravel Backend Developer** · Vital Analytics · 2022–2023  
+Backend application development, REST API implementation, database operations and business logic.
 
-## Technologies
+## Technical expertise
 
-**Backend & data**
+**Backend engineering**  
+![PHP](https://img.shields.io/badge/PHP-334155?style=flat-square&logo=php&logoColor=white) ![Laravel](https://img.shields.io/badge/Laravel-334155?style=flat-square&logo=laravel&logoColor=FF6B60) ![Node.js](https://img.shields.io/badge/Node.js-334155?style=flat-square&logo=nodedotjs&logoColor=85DD9B) ![Express](https://img.shields.io/badge/Express-334155?style=flat-square&logo=express&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-334155?style=flat-square&logo=wordpress&logoColor=white)
 
-![PHP](https://img.shields.io/badge/PHP-334155?style=flat-square&logo=php&logoColor=white) ![Laravel](https://img.shields.io/badge/Laravel-334155?style=flat-square&logo=laravel&logoColor=FF6B60) ![Node.js](https://img.shields.io/badge/Node.js-334155?style=flat-square&logo=nodedotjs&logoColor=85DD9B) ![Express](https://img.shields.io/badge/Express-334155?style=flat-square&logo=express&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-334155?style=flat-square&logo=wordpress&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-334155?style=flat-square&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-334155?style=flat-square&logo=sqlite&logoColor=white)
+**Frontend development**  
+![JavaScript](https://img.shields.io/badge/JavaScript-334155?style=flat-square&logo=javascript&logoColor=F7DF1E) ![TypeScript](https://img.shields.io/badge/TypeScript-334155?style=flat-square&logo=typescript&logoColor=7BB9FE) ![React](https://img.shields.io/badge/React-334155?style=flat-square&logo=react&logoColor=61DAFB) ![Angular](https://img.shields.io/badge/Angular-334155?style=flat-square&logo=angular&logoColor=FF879C) ![HTML5](https://img.shields.io/badge/HTML5-334155?style=flat-square&logo=html5&logoColor=E34F26) ![CSS3](https://img.shields.io/badge/CSS3-334155?style=flat-square&logo=css3&logoColor=7BB9FE) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-334155?style=flat-square&logo=tailwindcss&logoColor=67E8F9)
 
-**Web & mobile**
+**Mobile development**  
+![React Native](https://img.shields.io/badge/React%20Native-334155?style=flat-square&logo=react&logoColor=61DAFB) ![Expo](https://img.shields.io/badge/Expo-334155?style=flat-square&logo=expo&logoColor=white)
 
-![TypeScript](https://img.shields.io/badge/TypeScript-334155?style=flat-square&logo=typescript&logoColor=7BB9FE) ![JavaScript](https://img.shields.io/badge/JavaScript-334155?style=flat-square&logo=javascript&logoColor=F7DF1E) ![React](https://img.shields.io/badge/React-334155?style=flat-square&logo=react&logoColor=61DAFB) ![Angular](https://img.shields.io/badge/Angular-334155?style=flat-square&logo=angular&logoColor=FF879C) ![React Native](https://img.shields.io/badge/React%20Native-334155?style=flat-square&logo=react&logoColor=61DAFB) ![Expo](https://img.shields.io/badge/Expo-334155?style=flat-square&logo=expo&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-334155?style=flat-square&logo=tailwindcss&logoColor=67E8F9)
+**Databases**  
+![MySQL](https://img.shields.io/badge/MySQL-334155?style=flat-square&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-334155?style=flat-square&logo=sqlite&logoColor=white)
 
-**Engineering:** REST APIs · Webhooks · Authentication & RBAC · Payments · Automated testing · Git · AI-assisted development
+**API integrations & security**  
+`REST APIs` `Webhooks` `Stripe` `PayPal` `WhatsApp Cloud API` `JWT` `Authentication & RBAC`
 
-**Additional:** Python (foundational; OCR and automation prototypes).
+**Engineering practices**  
+`Git` `Automated testing` `Software architecture` `AI-assisted development`
+
+**Additional knowledge:** Python — foundational knowledge, OCR and automation prototypes.
 
 ## Education
 
-**MSc in Computer Science** · The Islamia University of Bahawalpur · 2022
+**Master of Science in Computer Science (MSc)**  
+The Islamia University of Bahawalpur · Graduated 2022
