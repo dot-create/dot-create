@@ -14,6 +14,12 @@ I'm a full-stack software developer who enjoys solving business problems through
   <a href="https://github.com/dot-create/BookHere"><img src="assets/profile-bookhere-artwork.jpg" alt="BookHere mobile property booking — illustrative preview" width="32%"></a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/dot-create/BookHere-Backend"><img src="assets/profile-bookhere-backend-artwork.jpg" alt="BookHere Backend — booking APIs and secure payments, illustrative preview" width="32%"></a>
+  <a href="https://github.com/dot-create/Electricity-Monitor"><img src="assets/profile-electricity-artwork.jpg" alt="Electricity Monitor — energy consumption and meter readings, illustrative preview" width="32%"></a>
+  <a href="https://github.com/dot-create/Document-Parser-API"><img src="assets/profile-document-parser-artwork.jpg" alt="Document Parser API — OCR and certificate data extraction, illustrative preview" width="32%"></a>
+</p>
+
 | Project | Contribution & focus |
 | --- | --- |
 | **[Construction Inspection SaaS](https://github.com/dot-create/Construction-Inspection-SaaS)** | Laravel APIs and Angular features for inspection management, safety scoring and PDF reporting. |
