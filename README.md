@@ -8,26 +8,32 @@ I'm a full-stack software developer who enjoys solving business problems through
 
 ## Selected projects
 
-<p align="center">
-  <a href="https://github.com/dot-create/Construction-Inspection-SaaS"><img src="assets/profile-inspection-artwork.jpg" alt="Construction inspection and reporting — illustrative preview" width="32%"></a>
-  <a href="https://github.com/dot-create/WhatsApp-Restaurant-Ordering"><img src="assets/profile-slice-fire-artwork.jpg" alt="WhatsApp ordering and kitchen operations — illustrative preview" width="32%"></a>
-  <a href="https://github.com/dot-create/BookHere"><img src="assets/profile-bookhere-artwork.jpg" alt="BookHere mobile property booking — illustrative preview" width="32%"></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/dot-create/BookHere-Backend"><img src="assets/profile-bookhere-backend-artwork.jpg" alt="BookHere Backend — booking APIs and secure payments, illustrative preview" width="32%"></a>
-  <a href="https://github.com/dot-create/Electricity-Monitor"><img src="assets/profile-electricity-artwork.jpg" alt="Electricity Monitor — energy consumption and meter readings, illustrative preview" width="32%"></a>
-  <a href="https://github.com/dot-create/Document-Parser-API"><img src="assets/profile-document-parser-artwork.jpg" alt="Document Parser API — OCR and certificate data extraction, illustrative preview" width="32%"></a>
-</p>
-
-| Project | Contribution & focus |
-| --- | --- |
-| **[Construction Inspection SaaS](https://github.com/dot-create/Construction-Inspection-SaaS)** | Laravel APIs and Angular features for inspection management, safety scoring and PDF reporting. |
-| **[WhatsApp Restaurant Ordering](https://github.com/dot-create/WhatsApp-Restaurant-Ordering)** | Direct ordering, mobile checkout, kitchen dashboard and webhook automation. [Demo](https://github.com/dot-create/WhatsApp-Restaurant-Ordering#product-demo) |
-| **[BookHere](https://github.com/dot-create/BookHere)** | React Native / Expo property booking app, marketplace API integration and payments. |
-| **[BookHere Backend](https://github.com/dot-create/BookHere-Backend)** | WordPress REST APIs, reservations, authentication and payment integration. |
-| **[Electricity Monitor](https://github.com/dot-create/Electricity-Monitor)** | Mobile energy consumption tracking and meter readings. |
-| **[Document Parser API](https://github.com/dot-create/Document-Parser-API)** | Python OCR and structured certificate data extraction. |
+<table width="100%">
+  <tr>
+    <td width="29%" valign="middle"><a href="https://github.com/dot-create/Construction-Inspection-SaaS"><img src="assets/profile-inspection-artwork.jpg" width="100%" alt="Construction Inspection SaaS — illustrative preview"></a></td>
+    <td valign="middle"><strong><a href="https://github.com/dot-create/Construction-Inspection-SaaS">Construction Inspection SaaS</a></strong><br>Laravel APIs and Angular features for inspection management, safety scoring and PDF reporting.</td>
+  </tr>
+  <tr>
+    <td width="29%" valign="middle"><a href="https://github.com/dot-create/WhatsApp-Restaurant-Ordering"><img src="assets/profile-slice-fire-artwork.jpg" width="100%" alt="WhatsApp Restaurant Ordering — illustrative preview"></a></td>
+    <td valign="middle"><strong><a href="https://github.com/dot-create/WhatsApp-Restaurant-Ordering">WhatsApp Restaurant Ordering</a></strong><br>Direct ordering, mobile checkout, kitchen dashboard and webhook automation. <a href="https://github.com/dot-create/WhatsApp-Restaurant-Ordering#product-demo">View demo</a>.</td>
+  </tr>
+  <tr>
+    <td width="29%" valign="middle"><a href="https://github.com/dot-create/BookHere"><img src="assets/profile-bookhere-artwork.jpg" width="100%" alt="BookHere — illustrative preview"></a></td>
+    <td valign="middle"><strong><a href="https://github.com/dot-create/BookHere">BookHere</a></strong><br>React Native / Expo property booking app, marketplace API integration and payments.</td>
+  </tr>
+  <tr>
+    <td width="29%" valign="middle"><a href="https://github.com/dot-create/BookHere-Backend"><img src="assets/profile-bookhere-backend-artwork.jpg" width="100%" alt="BookHere Backend — illustrative preview"></a></td>
+    <td valign="middle"><strong><a href="https://github.com/dot-create/BookHere-Backend">BookHere Backend</a></strong><br>WordPress REST APIs, reservations, authentication and payment integration.</td>
+  </tr>
+  <tr>
+    <td width="29%" valign="middle"><a href="https://github.com/dot-create/Electricity-Monitor"><img src="assets/profile-electricity-artwork.jpg" width="100%" alt="Electricity Monitor — illustrative preview"></a></td>
+    <td valign="middle"><strong><a href="https://github.com/dot-create/Electricity-Monitor">Electricity Monitor</a></strong><br>Mobile energy consumption tracking and meter readings.</td>
+  </tr>
+  <tr>
+    <td width="29%" valign="middle"><a href="https://github.com/dot-create/Document-Parser-API"><img src="assets/profile-document-parser-artwork.jpg" width="100%" alt="Document Parser API — illustrative preview"></a></td>
+    <td valign="middle"><strong><a href="https://github.com/dot-create/Document-Parser-API">Document Parser API</a></strong><br>Python OCR and structured certificate data extraction.</td>
+  </tr>
+</table>
 
 ### Additional professional work
 
