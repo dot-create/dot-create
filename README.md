@@ -6,45 +6,56 @@ I build business software that connects reliable backend systems with practical 
 
 ## Featured projects
 
-<table>
-  <tr>
-    <td width="28%" valign="middle"><a href="https://github.com/dot-create/Fire-Slice"><img src="assets/profile-slice-fire-artwork.jpg" alt="WhatsApp chat connected to a kitchen dashboard" width="220"></a></td>
-    <td valign="top"><strong><a href="https://github.com/dot-create/Fire-Slice">Slice &amp; Fire</a></strong><br>WhatsApp-first restaurant ordering and kitchen automation. Designed and built the ordering flow, mobile web cart, live kitchen dashboard and status notifications.<br><sub>Node.js · Express · SQLite · WhatsApp Cloud API</sub><br><a href="https://github.com/dot-create/Fire-Slice">Case study</a> · <a href="https://github.com/dot-create/Fire-Slice#product-demo">Video demo</a></td>
-  </tr>
-  <tr>
-    <td width="28%" valign="middle"><a href="https://github.com/dot-create/Construction-Inspection-SaaS"><img src="assets/profile-inspection-artwork.jpg" alt="Inspection checklist and PDF report" width="220"></a></td>
-    <td valign="top"><strong><a href="https://github.com/dot-create/Construction-Inspection-SaaS">Construction Inspection SaaS</a></strong><br>Inspection planning, field reporting, automated scoring and PDF generation. My contribution includes Laravel backend and API development alongside Angular application work.<br><sub>Laravel · Angular · TypeScript · REST APIs</sub><br><a href="https://github.com/dot-create/Construction-Inspection-SaaS">Case study &amp; architecture</a></td>
-  </tr>
-  <tr>
-    <td width="28%" valign="middle"><a href="https://github.com/dot-create/BookHere"><img src="assets/profile-bookhere-artwork.jpg" alt="Mobile property booking application connected to a backend" width="220"></a></td>
-    <td valign="top"><strong><a href="https://github.com/dot-create/BookHere">BookHere</a></strong><br>Cross-platform property rental and booking application. Developed mobile features, marketplace API integrations and payment-related workflows.<br><sub>React Native · Expo · TypeScript · PHP · WordPress</sub><br><a href="https://github.com/dot-create/BookHere">Mobile app</a> · <a href="https://github.com/dot-create/BookHere-Backend">Backend APIs</a></td>
-  </tr>
-</table>
+### [WhatsApp Restaurant Ordering & Kitchen Automation](https://github.com/dot-create/Fire-Slice)
+
+<a href="https://github.com/dot-create/Fire-Slice"><img src="assets/profile-slice-fire-artwork.jpg" alt="WhatsApp chat connected to a kitchen dashboard" width="420"></a>
+
+WhatsApp-first ordering platform for independent restaurants. Designed and built guided and free-text ordering, the mobile web cart, live kitchen dashboard and automated status notifications.
+
+**Stack:** Node.js · Express · SQLite · WhatsApp Cloud API
+
+[Case study](https://github.com/dot-create/Fire-Slice) · [Video demo](https://github.com/dot-create/Fire-Slice#product-demo)
+
+### [Construction Inspection SaaS](https://github.com/dot-create/Construction-Inspection-SaaS)
+
+<a href="https://github.com/dot-create/Construction-Inspection-SaaS"><img src="assets/profile-inspection-artwork.jpg" alt="Inspection checklist and PDF report" width="420"></a>
+
+Inspection planning, field reporting, automated scoring and PDF generation. My contribution includes Laravel backend and API development alongside Angular application work.
+
+**Stack:** Laravel · Angular · TypeScript · REST APIs
+
+[Case study & architecture](https://github.com/dot-create/Construction-Inspection-SaaS)
+
+### [BookHere](https://github.com/dot-create/BookHere)
+
+<a href="https://github.com/dot-create/BookHere"><img src="assets/profile-bookhere-artwork.jpg" alt="Mobile property booking application connected to a backend" width="420"></a>
+
+Cross-platform property rental and booking application. Developed mobile features, marketplace API integrations and payment-related workflows.
+
+**Stack:** React Native · Expo · TypeScript · PHP · WordPress
+
+[Mobile app](https://github.com/dot-create/BookHere) · [Backend APIs](https://github.com/dot-create/BookHere-Backend)
 
 <sub>Project artwork is illustrative; case studies contain the product details and workflows.</sub>
 
 ## Selected professional work
 
-| Project | Contribution |
-| --- | --- |
-| [BookHere Documentation](https://github.com/webpenter/bookhere-documentation) | Interactive documentation hub with search, responsive navigation and a Gemini-powered assistant. |
-| [Ranch Master](https://github.com/codesired/ranch-master) | React and Node.js livestock management platform, including finance, inventory and ranch operations. |
-| [Houzilo / Houzez](https://github.com/webpenter/houzilo-mobile-documentation) | WordPress REST API integration and backend support for real-estate mobile apps. |
-| Homey & Listeo | Custom WordPress development for property listing, rental and booking workflows. |
+- **[BookHere Documentation](https://github.com/webpenter/bookhere-documentation)** — Interactive documentation hub with search, responsive navigation and a Gemini-powered assistant.
+- **[Ranch Master](https://github.com/codesired/ranch-master)** — React and Node.js livestock management platform, including finance, inventory and ranch operations.
+- **[Houzilo / Houzez](https://github.com/webpenter/houzilo-mobile-documentation)** — WordPress REST API integration and backend support for real-estate mobile apps.
+- **Homey & Listeo** — Custom WordPress development for property listing, rental and booking workflows.
 
 ## Personal projects & experiments
 
-| Project | Description | Stack |
-| --- | --- | --- |
-| [Electricity Monitor](https://github.com/dot-create/Electricity-Monitor) | Local-first mobile tracker for meter readings, consumption history and usage alerts. | React Native, Expo, TypeScript |
-| [Document Parser API](https://github.com/dot-create/ocr) | OCR prototype for extracting structured information from certificate images. | Python, Flask, OpenCV, Tesseract |
+- **[Electricity Monitor](https://github.com/dot-create/Electricity-Monitor)** — Local-first mobile tracker for meter readings, consumption history and usage alerts.  
+  *React Native · Expo · TypeScript*
+- **[Document Parser API](https://github.com/dot-create/ocr)** — OCR prototype for extracting structured information from certificate images.  
+  *Python · Flask · OpenCV · Tesseract*
 
 ## Experience
 
-| Role | Company | Period |
-| --- | --- | --- |
-| Full-Stack Developer | Webpenter Inc. | 2023 – Present |
-| PHP / Laravel Backend Developer | Vital Analytics | 2022 – 2023 |
+- **Full-Stack Developer** — Webpenter Inc. · 2023 – Present
+- **PHP / Laravel Backend Developer** — Vital Analytics · 2022 – 2023
 
 **Education:** MSc in Computer Science · 2022
 
