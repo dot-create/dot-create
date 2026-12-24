@@ -1,42 +1,50 @@
 ![Ahmad Raza — Full-Stack Software Developer | Backend, Web, Mobile and Automation](assets/profile-banner.jpg)
 
-I build business software that connects reliable backend systems with practical web and mobile experiences. My work spans REST APIs, multi-tenant SaaS, payment integrations and workflow automation.
+I design and develop business-focused software across backend systems, web applications and cross-platform mobile experiences.
+
+My work focuses on REST API development, SaaS architecture, payment integrations, workflow automation and AI-assisted software engineering.
 
 [**LinkedIn**](https://www.linkedin.com/in/ahmad-raza-021848201) · [**Explore repositories**](https://github.com/dot-create?tab=repositories) · Pakistan
 
 ## Featured projects
 
-### [WhatsApp Restaurant Ordering & Kitchen Automation](https://github.com/dot-create/Fire-Slice)
-
-<a href="https://github.com/dot-create/Fire-Slice"><img src="assets/profile-slice-fire-artwork.jpg" alt="WhatsApp chat connected to a kitchen dashboard" width="420"></a>
-
-WhatsApp-first ordering platform for independent restaurants. Designed and built guided and free-text ordering, the mobile web cart, live kitchen dashboard and automated status notifications.
-
-**Stack:** Node.js · Express · SQLite · WhatsApp Cloud API
-
-[Case study](https://github.com/dot-create/Fire-Slice) · [Video demo](https://github.com/dot-create/Fire-Slice#product-demo)
-
 ### [Construction Inspection SaaS](https://github.com/dot-create/Construction-Inspection-SaaS)
 
-<a href="https://github.com/dot-create/Construction-Inspection-SaaS"><img src="assets/profile-inspection-artwork.jpg" alt="Inspection checklist and PDF report" width="420"></a>
+<a href="https://github.com/dot-create/Construction-Inspection-SaaS"><img src="assets/profile-inspection-artwork.jpg" alt="Construction inspection checklist and digital reporting" width="420"></a>
 
-Inspection planning, field reporting, automated scoring and PDF generation. My contribution includes Laravel backend and API development alongside Angular application work.
+A production platform for inspection planning, field reporting, automated safety scoring and PDF generation.
+
+**My contribution:** Laravel backend and REST APIs, Angular application features, role-based access and business workflows as part of an engineering team.
 
 **Stack:** Laravel · Angular · TypeScript · REST APIs
 
 [Case study & architecture](https://github.com/dot-create/Construction-Inspection-SaaS)
 
-### [BookHere](https://github.com/dot-create/BookHere)
+### [WhatsApp Restaurant Ordering & Kitchen Automation](https://github.com/dot-create/WhatsApp-Restaurant-Ordering)
 
-<a href="https://github.com/dot-create/BookHere"><img src="assets/profile-bookhere-artwork.jpg" alt="Mobile property booking application connected to a backend" width="420"></a>
+<a href="https://github.com/dot-create/WhatsApp-Restaurant-Ordering"><img src="assets/profile-slice-fire-artwork.jpg" alt="WhatsApp ordering and kitchen dashboard" width="420"></a>
 
-Cross-platform property rental and booking application. Developed mobile features, marketplace API integrations and payment-related workflows.
+A direct-ordering platform that connects guided and free-text WhatsApp conversations, mobile web checkout and kitchen operations.
+
+**My contribution:** Designed and built the full ordering flow, deterministic parser, webhook reliability layer, mobile cart and live kitchen dashboard. Project documentation reports 361 passing automated assertions.
+
+**Stack:** Node.js · Express · SQLite · WhatsApp Cloud API
+
+[Case study](https://github.com/dot-create/WhatsApp-Restaurant-Ordering) · [Video demo](https://github.com/dot-create/WhatsApp-Restaurant-Ordering#product-demo)
+
+### [BookHere — Property Booking Platform](https://github.com/dot-create/BookHere)
+
+<a href="https://github.com/dot-create/BookHere"><img src="assets/profile-bookhere-artwork.jpg" alt="Mobile property booking and backend integration" width="420"></a>
+
+Cross-platform property rental and booking application with companion marketplace REST APIs.
+
+**My contribution:** Mobile application development with React Native and Expo, marketplace API integration, booking and payment workflows, as part of a team.
 
 **Stack:** React Native · Expo · TypeScript · PHP · WordPress
 
 [Mobile app](https://github.com/dot-create/BookHere) · [Backend APIs](https://github.com/dot-create/BookHere-Backend)
 
-<sub>Project artwork is illustrative; case studies contain the product details and workflows.</sub>
+<sub>Illustrative project artwork; detailed workflows and engineering decisions are documented in the case studies.</sub>
 
 ## Selected professional work
 
@@ -45,21 +53,7 @@ Cross-platform property rental and booking application. Developed mobile feature
 - **[Houzilo / Houzez](https://github.com/webpenter/houzilo-mobile-documentation)** — WordPress REST API integration and backend support for real-estate mobile apps.
 - **Homey & Listeo** — Custom WordPress development for property listing, rental and booking workflows.
 
-## Personal projects & experiments
-
-- **[Electricity Monitor](https://github.com/dot-create/Electricity-Monitor)** — Local-first mobile tracker for meter readings, consumption history and usage alerts.  
-  *React Native · Expo · TypeScript*
-- **[Document Parser API](https://github.com/dot-create/ocr)** — OCR prototype for extracting structured information from certificate images.  
-  *Python · Flask · OpenCV · Tesseract*
-
-## Experience
-
-- **Full-Stack Developer** — Webpenter Inc. · 2023 – Present
-- **PHP / Laravel Backend Developer** — Vital Analytics · 2022 – 2023
-
-**Education:** MSc in Computer Science · 2022
-
-## Technical skills
+## Technical expertise
 
 **Backend & APIs**
 
@@ -73,5 +67,24 @@ Cross-platform property rental and booking application. Developed mobile feature
 
 REST APIs · Webhooks · Authentication & RBAC · Payment integrations · SaaS architecture · Automated testing · Git · AI-assisted development
 
+**Additional skills:** Python (foundational; OCR and automation prototypes)
+
 **Currently learning:** Advanced Python, software architecture and AI-powered automation.
 
+## Professional experience
+
+- **Full-Stack Developer** — Webpenter Inc. · 2023 – Present
+- **PHP / Laravel Backend Developer** — Vital Analytics · 2022 – 2023
+
+**Education:** MSc in Computer Science · 2022
+
+## Personal projects & experiments
+
+- **[Electricity Monitor](https://github.com/dot-create/Electricity-Monitor)** — Local-first mobile tracker for meter readings, consumption history and usage alerts.  
+  *React Native · Expo · TypeScript*
+- **[Document Parser API](https://github.com/dot-create/Document-Parser-API)** — OCR prototype for extracting structured information from certificate images.  
+  *Python · Flask · OpenCV · Tesseract*
+
+## Connect
+
+Interested in collaborating on business software, APIs, mobile applications or automation? [Connect with me on LinkedIn](https://www.linkedin.com/in/ahmad-raza-021848201).
