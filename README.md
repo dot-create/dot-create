@@ -11,27 +11,27 @@ I'm a full-stack software developer who enjoys solving business problems through
 <table width="100%">
   <tr>
     <td width="29%" valign="middle"><a href="https://github.com/dot-create/Construction-Inspection-SaaS"><img src="assets/profile-inspection-artwork.jpg" width="100%" alt="Construction Inspection SaaS — illustrative preview"></a></td>
-    <td valign="middle"><strong><a href="https://github.com/dot-create/Construction-Inspection-SaaS">Construction Inspection SaaS</a></strong><br>Laravel APIs and Angular features for inspection management, safety scoring and PDF reporting.</td>
+    <td valign="middle"><strong><a href="https://github.com/dot-create/Construction-Inspection-SaaS">Construction Inspection SaaS</a></strong><br>Laravel APIs and Angular features for inspection management, safety scoring and PDF reporting.<br><strong>Stack:</strong> <code>Laravel 12</code> <code>PHP</code> <code>Angular 21</code> <code>TypeScript</code> <code>Tailwind CSS</code></td>
   </tr>
   <tr>
     <td width="29%" valign="middle"><a href="https://github.com/dot-create/WhatsApp-Restaurant-Ordering"><img src="assets/profile-slice-fire-artwork.jpg" width="100%" alt="WhatsApp Restaurant Ordering — illustrative preview"></a></td>
-    <td valign="middle"><strong><a href="https://github.com/dot-create/WhatsApp-Restaurant-Ordering">WhatsApp Restaurant Ordering</a></strong><br>Direct ordering, mobile checkout, kitchen dashboard and webhook automation. <a href="https://github.com/dot-create/WhatsApp-Restaurant-Ordering#product-demo">View demo</a>.</td>
+    <td valign="middle"><strong><a href="https://github.com/dot-create/WhatsApp-Restaurant-Ordering">WhatsApp Restaurant Ordering</a></strong><br>Direct ordering, mobile checkout, kitchen dashboard and webhook automation. <a href="https://github.com/dot-create/WhatsApp-Restaurant-Ordering#product-demo">View demo</a>.<br><strong>Stack:</strong> <code>Node.js</code> <code>Express</code> <code>SQLite</code> <code>Vanilla JS</code> <code>WhatsApp Cloud API</code></td>
   </tr>
   <tr>
     <td width="29%" valign="middle"><a href="https://github.com/dot-create/BookHere"><img src="assets/profile-bookhere-artwork.jpg" width="100%" alt="BookHere — illustrative preview"></a></td>
-    <td valign="middle"><strong><a href="https://github.com/dot-create/BookHere">BookHere</a></strong><br>React Native / Expo property booking app, marketplace API integration and payments.</td>
+    <td valign="middle"><strong><a href="https://github.com/dot-create/BookHere">BookHere</a></strong><br>React Native / Expo property booking app, marketplace API integration and payments.<br><strong>Stack:</strong> <code>React Native</code> <code>Expo</code> <code>TypeScript</code> <code>WordPress REST API</code> <code>Stripe</code> <code>PayPal</code></td>
   </tr>
   <tr>
     <td width="29%" valign="middle"><a href="https://github.com/dot-create/BookHere-Backend"><img src="assets/profile-bookhere-backend-artwork.jpg" width="100%" alt="BookHere Backend — illustrative preview"></a></td>
-    <td valign="middle"><strong><a href="https://github.com/dot-create/BookHere-Backend">BookHere Backend</a></strong><br>WordPress REST APIs, reservations, authentication and payment integration.</td>
+    <td valign="middle"><strong><a href="https://github.com/dot-create/BookHere-Backend">BookHere Backend</a></strong><br>WordPress REST APIs, reservations, authentication and payment integration.<br><strong>Stack:</strong> <code>PHP</code> <code>WordPress REST API</code> <code>JWT</code> <code>Composer</code> <code>Stripe</code> <code>PayPal</code></td>
   </tr>
   <tr>
     <td width="29%" valign="middle"><a href="https://github.com/dot-create/Electricity-Monitor"><img src="assets/profile-electricity-artwork.jpg" width="100%" alt="Electricity Monitor — illustrative preview"></a></td>
-    <td valign="middle"><strong><a href="https://github.com/dot-create/Electricity-Monitor">Electricity Monitor</a></strong><br>Mobile energy consumption tracking and meter readings.</td>
+    <td valign="middle"><strong><a href="https://github.com/dot-create/Electricity-Monitor">Electricity Monitor</a></strong><br>Mobile energy consumption tracking and meter readings.<br><strong>Stack:</strong> <code>React Native</code> <code>Expo</code> <code>TypeScript</code> <code>AsyncStorage</code> <code>Chart Kit</code></td>
   </tr>
   <tr>
     <td width="29%" valign="middle"><a href="https://github.com/dot-create/Document-Parser-API"><img src="assets/profile-document-parser-artwork.jpg" width="100%" alt="Document Parser API — illustrative preview"></a></td>
-    <td valign="middle"><strong><a href="https://github.com/dot-create/Document-Parser-API">Document Parser API</a></strong><br>Python OCR and structured certificate data extraction.</td>
+    <td valign="middle"><strong><a href="https://github.com/dot-create/Document-Parser-API">Document Parser API</a></strong><br>Python OCR and structured certificate data extraction.<br><strong>Stack:</strong> <code>Python</code> <code>Flask</code> <code>Tesseract</code> <code>OpenCV</code> <code>pandas</code></td>
   </tr>
 </table>
 
