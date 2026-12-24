@@ -1,4 +1,4 @@
-![Ahmad Raza — Full-Stack Software Developer](assets/profile-hero-v2.svg)
+![Ahmad Raza — Full-Stack Software Developer | Backend, Web, Mobile and Automation](assets/profile-banner.jpg)
 
 I build business software that connects reliable backend systems with practical web and mobile experiences. My work spans REST APIs, multi-tenant SaaS, payment integrations and workflow automation.
 
